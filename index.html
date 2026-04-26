@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grammar Reference — RU · EN · DE</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--fb:'EB Garamond',Georgia,serif;--fm:'Fira Mono',monospace;--tr:.22s ease}
+body.t-ruen{--bg:#0d0c14;--su:#161422;--br:#2a2740;--ac:#e8c547;--a2:#b57bee;--tx:#e8e4f0;--mu:#7a7590;--re:#161422;--ro:#120f1e;--rh:#201d35;--hb:#1e1c2e;--ht:#e8e4f0;--tc:#e8c547;--tb:#1a1730;--wb:#2a1f50;--wt:#b57bee;--ab:#e8c547;--at:#0d0c14;--st:#7a7590;--tp:#e8c547}
+body.t-rude{--bg:#f2ede3;--su:#fff;--br:#cec4a8;--ac:#1a3a5c;--a2:#8b2635;--tx:#1c1c1c;--mu:#6b6357;--re:#fff;--ro:#f8f4ec;--rh:#edf3f9;--hb:#1a3a5c;--ht:#f2ede3;--tc:#1a3a5c;--tb:#e2ecf5;--wb:#fde8eb;--wt:#8b2635;--ab:#8b2635;--at:#fff;--st:#6b6357;--tp:#8b2635}
+body.t-enru{--bg:#071a17;--su:#0e2720;--br:#1a3d35;--ac:#4ecba8;--a2:#f0a050;--tx:#d8f0ea;--mu:#5a8a7a;--re:#0e2720;--ro:#0a1f19;--rh:#152f28;--hb:#0a2520;--ht:#d8f0ea;--tc:#4ecba8;--tb:#0d2822;--wb:#1a3310;--wt:#7ed458;--ab:#4ecba8;--at:#071a17;--st:#5a8a7a;--tp:#4ecba8}
+body.t-deru{--bg:#faf4e8;--su:#fff;--br:#d9c88a;--ac:#5a3800;--a2:#b03a00;--tx:#1e1400;--mu:#7a6030;--re:#fff;--ro:#fdf8ee;--rh:#f0e8cc;--hb:#5a3800;--ht:#faf4e8;--tc:#5a3800;--tb:#f5e8c0;--wb:#fff0cc;--wt:#b03a00;--ab:#b03a00;--at:#fff;--st:#7a6030;--tp:#b03a00}
+body{background:var(--bg);color:var(--tx);font-family:var(--fb);font-size:15px;line-height:1.55;transition:background var(--tr),color var(--tr)}
+#top{position:sticky;top:0;z-index:100;background:var(--hb);padding:.5rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;border-bottom:2px solid var(--tp);box-shadow:0 2px 14px rgba(0,0,0,.28);transition:background var(--tr),border-color var(--tr)}
+#top h1{font-size:1rem;font-weight:600;color:var(--ht);letter-spacing:.4px;white-space:nowrap}
+#top h1 em{opacity:.55;font-style:italic;font-weight:400;font-size:.82rem;margin-left:.5rem}
+.lsw{display:flex;gap:.3rem;background:rgba(0,0,0,.2);padding:.22rem;border-radius:8px;flex-wrap:wrap}
+.lb{padding:.32rem .8rem;border:none;border-radius:5px;font-family:var(--fb);font-size:.78rem;cursor:pointer;background:transparent;color:var(--st);transition:all var(--tr);white-space:nowrap}
+.lb.on{background:var(--ab);color:var(--at);font-weight:600}
+#snw{background:var(--su);border-bottom:1px solid var(--br);overflow-x:auto;position:sticky;top:48px;z-index:90;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+#sn{display:flex;max-width:1150px;margin:0 auto;padding:0 1rem}
+.sb{background:none;border:none;border-bottom:3px solid transparent;color:var(--mu);padding:.62rem .82rem;cursor:pointer;font-family:var(--fb);font-size:.76rem;white-space:nowrap;transition:color var(--tr),border-color var(--tr)}
+.sb.on{color:var(--ac);border-bottom-color:var(--ac);font-weight:600}
+#content{max-width:1150px;margin:0 auto;padding:1.8rem 1rem 3rem}
+.sh{margin-bottom:1.4rem;padding-left:1rem;border-left:4px solid var(--ac);transition:border-color var(--tr)}
+.sh h2{font-size:1.3rem;color:var(--ac);font-weight:600}
+.sh p{color:var(--mu);font-size:.87rem;margin-top:.2rem;font-style:italic}
+.card{margin-bottom:2rem;border-radius:8px;overflow:hidden;border:1px solid var(--br);box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.cl{background:var(--hb);padding:.52rem 1rem;display:flex;align-items:center;gap:.5rem}
+.cd{color:var(--ac);font-size:.6rem;flex-shrink:0}
+.ct{color:var(--ht);font-size:.78rem;font-family:var(--fm);letter-spacing:.2px}
+.cw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.87rem}
+thead tr{background:var(--tb)}
+th{padding:.52rem .9rem;text-align:left;color:var(--tc);font-weight:600;font-size:.68rem;text-transform:uppercase;letter-spacing:.8px;border-bottom:2px solid var(--br);white-space:nowrap;font-family:var(--fm)}
+tbody tr:nth-child(even){background:var(--re)}
+tbody tr:nth-child(odd){background:var(--ro)}
+tbody tr:hover{background:var(--rh)}
+td{padding:.5rem .9rem;border-bottom:1px solid var(--br);vertical-align:top;white-space:pre-line}
+td:first-child{color:var(--mu);font-size:.82rem;white-space:nowrap}
+tr.wr td{background:var(--wb)!important}
+tr.wr td:first-child{color:var(--wt);font-weight:600}
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:.4rem;padding:.85rem;background:var(--ro)}
+.ac{background:var(--su);border:1px solid var(--br);border-radius:6px;padding:.55rem .65rem;display:flex;flex-direction:column;gap:.07rem}
+.ac:hover{background:var(--rh)}
+.al{font-size:1.5rem;line-height:1;color:var(--ac)}
+.as{font-size:.7rem;color:var(--a2);font-family:var(--fm)}
+.am{font-size:.68rem;color:var(--mu)}
+@keyframes fi{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+#content{animation:fi .22s ease}
+@media(max-width:600px){th,td{padding:.42rem .6rem}.sb{padding:.55rem .6rem;font-size:.7rem}#top h1 em{display:none}.lb{padding:.3rem .55rem;font-size:.7rem}}
+</style>
+</head>
+<body class="t-ruen">
+<div id="top">
+  <h1>Grammar Reference <em>Грамматика · Grammatik</em></h1>
+  <div class="lsw">
+    <button class="lb on" onclick="swL('ruen')">🇷🇺→🇬🇧 RU–EN</button>
+    <button class="lb" onclick="swL('rude')">🇷🇺→🇩🇪 RU–DE</button>
+    <button class="lb" onclick="swL('enru')">🇬🇧→🇷🇺 EN–RU</button>
+    <button class="lb" onclick="swL('deru')">🇩🇪→🇷🇺 DE–RU</button>
+  </div>
+</div>
+<div id="snw"><div id="sn"></div></div>
+<div id="content"></div>
+<script>
+/* CYRILLIC */
+const CE=[["А а","[a]","'a' in father","да — yes"],["Б б","[b]","'b' in bed","брат — brother"],["В в","[v]","'v' in vet","вода — water"],["Г г","[g]","'g' in get","год — year"],["Д д","[d]","'d' in dog","дом — house"],["Е е","[ye]","'ye' in yes","есть — to eat"],["Ё ё","[yo]","'yo' in yoke","ёж — hedgehog"],["Ж ж","[zh]","'s' in measure","жить — to live"],["З з","[z]","'z' in zoo","знать — to know"],["И и","[ee]","'ee' in see","или — or"],["Й й","[y]","'y' in boy","мой — my"],["К к","[k]","'k' in kit","книга — book"],["Л л","[l]","'l' in lamp","луна — moon"],["М м","[m]","'m' in map","мать — mother"],["Н н","[n]","'n' in net","нет — no"],["О о","[o]","'o' in more","окно — window"],["П п","[p]","'p' in pet","папа — dad"],["Р р","[r]","rolled R","рука — hand"],["С с","[s]","'s' in sun","слово — word"],["Т т","[t]","'t' in top","там — there"],["У у","[oo]","'oo' in boot","утро — morning"],["Ф ф","[f]","'f' in fun","фото — photo"],["Х х","[kh]","'ch' in loch","хлеб — bread"],["Ц ц","[ts]","'ts' in bits","цвет — colour"],["Ч ч","[ch]","'ch' in church","час — hour"],["Ш ш","[sh]","'sh' in shop","школа — school"],["Щ щ","[shch]","fresh+cheese merged","щи — cabbage soup"],["Ъ ъ","[hard sign]","silent separator","объект — object"],["Ы ы","[y]","no EN equiv.","ты — you"],["Ь ь","[soft sign]","softens consonant","мать — mother"],["Э э","[e]","'e' in met","это — this"],["Ю ю","[yu]","'yu' in yule","юг — south"],["Я я","[ya]","'ya' in yard","я — I"]];
+const CD=[["А а","[a]","wie 'a' in Vater","да — ja"],["Б б","[b]","wie 'b' in Bett","брат — Bruder"],["В в","[w]","wie 'w' in Wasser","вода — Wasser"],["Г г","[g]","wie 'g' in gut","год — Jahr"],["Д д","[d]","wie 'd' in dort","дом — Haus"],["Е е","[je]","wie 'je' in jetzt","есть — es gibt"],["Ё ё","[jo]","wie 'jo' in Joch","ёж — Igel"],["Ж ж","[zh]","frz. 'j' in Jour","жить — leben"],["З з","[s]","stimmhaftes s","знать — wissen"],["И и","[i]","wie 'i' in nie","или — oder"],["Й й","[j]","wie 'j' in ja (kurz)","мой — mein"],["К к","[k]","wie 'k' in Kind","книга — Buch"],["Л л","[l]","wie 'l' in Lampe","луна — Mond"],["М м","[m]","wie 'm' in Mutter","мать — Mutter"],["Н н","[n]","wie 'n' in Nacht","нет — nein"],["О о","[o]","wie 'o' in offen","окно — Fenster"],["П п","[p]","wie 'p' in Pause","папа — Papa"],["Р р","[r]","gerolltes R","рука — Hand"],["С с","[ss]","wie 'ss' in Wasser","слово — Wort"],["Т т","[t]","wie 't' in Tisch","там — dort"],["У у","[u]","wie 'u' in Mut","утро — Morgen"],["Ф ф","[f]","wie 'f' in Foto","фото — Foto"],["Х х","[ch]","wie 'ch' in Buch","хлеб — Brot"],["Ц ц","[ts]","wie 'ts' in Katze","цвет — Farbe"],["Ч ч","[tsch]","wie 'tsch' in Deutsch","час — Stunde"],["Ш ш","[sch]","wie 'sch' in Schule","школа — Schule"],["Щ щ","[schtsch]","frisch+Schuhe","щи — Kohlsuppe"],["Ъ ъ","[Hartzeichen]","kein Laut - trennt","объект — Objekt"],["Ы ы","[y]","kein dt. Äquiv.","ты — du"],["Ь ь","[Weichzeichen]","erweicht Konsonant","мать — Mutter"],["Э э","[e]","wie 'e' in Bett","это — das/dies"],["Ю ю","[ju]","wie 'ju' in Jura","юг — Süden"],["Я я","[ja]","wie 'ja' in ja","я — ich"]];
+/* RU->EN DATA */
+const DR=[
+{id:"pro",nav:"Местоимения",title:"Personal Pronouns",sub:"я, ты, он, она, оно, мы, вы, они",tables:[
+{label:"Nominative — subject pronouns",headers:["Person","Russian","Pronunciation","English"],rows:[["1st sg.","я","ya","I"],["2nd sg.","ты","ty","you (informal)"],["3rd sg. m.","он","on","he"],["3rd sg. f.","она","ana","she"],["3rd sg. n.","оно","ano","it"],["1st pl.","мы","my","we"],["2nd pl./formal","вы","vy","you (pl./polite)"],["3rd pl.","они","ani","they"]]},
+{label:"Pronouns across all 6 cases",headers:["Case","я","ты","он","она","мы","вы","они"],rows:[["Nominative","я","ты","он","она","мы","вы","они"],["Genitive","меня","тебя","его","её","нас","вас","их"],["Dative","мне","тебе","ему","ей","нам","вам","им"],["Accusative","меня","тебя","его","её","нас","вас","их"],["Instrumental","мной","тобой","им","ей","нами","вами","ими"],["Prepositional","мне","тебе","нём","ней","нас","вас","них"]]}
+]},
+{id:"cas",nav:"Падежи",title:"The 6 Cases",sub:"Nouns, pronouns and adjectives change ending by grammatical role",tables:[
+{label:"Cases overview",headers:["Case","Question","Main use","Example"],rows:[["Nominative","кто? что?","Subject","Кот спит. — The cat sleeps."],["Genitive","кого? чего?","Possession, absence","У меня нет кота. — I have no cat."],["Dative","кому? чему?","Indirect object","Я дал коту молоко. — I gave the cat milk."],["Accusative","кого? что?","Direct object","Я вижу кота. — I see the cat."],["Instrumental","кем? чем?","Means, accompaniment","Я пишу ручкой. — I write with a pen."],["Prepositional","о ком? о чём?","Location, topic","Я думаю о коте. — I think about the cat."]]}
+]},
+{id:"nou",nav:"Существит.",title:"Noun Genders & Endings",sub:"Every Russian noun has a gender",tables:[
+{label:"Determining gender",headers:["Gender","Typical ending","Examples","Watch out"],rows:[["Masculine (м)","consonant, -й, -ь","стол, музей, путь","дядя (uncle) = masculine!"],["Feminine (ж)","-а, -я, -ь","книга, семья, тетрадь","путь (way) = masculine!"],["Neuter (ср)","-о, -е","окно, море, время","время = neuter, irregular"]]},
+{label:"Plural endings — Nominative",headers:["Gender","Sg. ending","Pl. ending","Singular","Plural"],rows:[["Masculine","consonant","-ы/-и","стол","столы"],["Masculine","-й","-и","музей","музеи"],["Feminine","-а","-ы/-и","книга","книги"],["Feminine","-я","-и","семья","семьи"],["Neuter","-о","-а","окно","окна"],["Neuter","-е","-я","море","моря"]]}
+]},
+{id:"adj",nav:"Прилагат.",title:"Adjective Endings",sub:"Adjectives agree with noun in gender, number and case",tables:[
+{label:"Nominative — hard vs soft stem",headers:["Gender/Number","Hard ending","Soft ending","Hard example","Soft example"],rows:[["Masculine","-ый/-ой","-ий","новый (new)","синий (blue)"],["Feminine","-ая","-яя","новая","синяя"],["Neuter","-ое/-ее","-ее","новое","синее"],["Plural","-ые/-ие","-ие","новые","синие"]]}
+]},
+{id:"vrb",nav:"Глаголы",title:"Verb Conjugation",sub:"Present tense · past tense · two conjugation types",tables:[
+{label:"Type 1 (-ать/-ять) — читать (to read)",headers:["Person","Ending","Form","English"],rows:[["я","-ю","читаю","I read"],["ты","-ешь","читаешь","you read"],["он/она","-ет","читает","he/she reads"],["мы","-ем","читаем","we read"],["вы","-ете","читаете","you (pl.) read"],["они","-ют","читают","they read"]]},
+{label:"Type 2 (-ить/-еть) — говорить (to speak)",headers:["Person","Ending","Form","English"],rows:[["я","-ю","говорю","I speak"],["ты","-ишь","говоришь","you speak"],["он/она","-ит","говорит","he/she speaks"],["мы","-им","говорим","we speak"],["вы","-ите","говорите","you (pl.) speak"],["они","-ят","говорят","they speak"]]},
+{label:"Essential irregular verbs",headers:["Infinitive","я","ты","он/она","мы","вы","они","Meaning"],rows:[["быть","(есть)","(есть)","есть","(есть)","(есть)","(есть)","to be"],["идти","иду","идёшь","идёт","идём","идёте","идут","to go (foot)"],["ехать","еду","едешь","едет","едем","едете","едут","to go (vehicle)"],["хотеть","хочу","хочешь","хочет","хотим","хотите","хотят","to want"],["мочь","могу","можешь","может","можем","можете","могут","can"],["знать","знаю","знаешь","знает","знаем","знаете","знают","to know"],["есть","ем","ешь","ест","едим","едите","едят","to eat"],["пить","пью","пьёшь","пьёт","пьём","пьёте","пьют","to drink"],["любить","люблю","любишь","любит","любим","любите","любят","to love"],["видеть","вижу","видишь","видит","видим","видите","видят","to see"],["жить","живу","живёшь","живёт","живём","живёте","живут","to live"],["давать","даю","даёшь","даёт","даём","даёте","дают","to give"]]},
+{label:"Past tense — agrees with subject gender",headers:["Gender/Number","Ending","читать","English"],rows:[["Masculine","-л","читал","he read"],["Feminine","-ла","читала","she read"],["Neuter","-ло","читало","it read"],["Plural","-ли","читали","they read"]]}
+]},
+{id:"num",nav:"Числа",title:"Numbers — Числительные",sub:"Cardinals and counting rules",tables:[
+{label:"0–20",headers:["#","Russian","Pronunciation"],rows:[["0","ноль","nol'"],["1","один/одна/одно","adin/adna/adno"],["2","два/две","dva/dve"],["3","три","tri"],["4","четыре","chetyre"],["5","пять","pyat'"],["6","шесть","shest'"],["7","семь","sem'"],["8","восемь","vosem'"],["9","девять","devyat'"],["10","десять","desyat'"],["11","одиннадцать","odinnadtsat'"],["12","двенадцать","dvenadtsat'"],["13","тринадцать","trinadtsat'"],["14","четырнадцать","chetyrnadtsat'"],["15","пятнадцать","pyatnadtsat'"],["16","шестнадцать","shestnadtsat'"],["17","семнадцать","semnadtsat'"],["18","восемнадцать","vosemnadtsat'"],["19","девятнадцать","devyatnadtsat'"],["20","двадцать","dvadtsat'"]]},
+{label:"Tens, hundreds & counting rules",headers:["#","Russian","Note"],rows:[["30","тридцать",""],["40","сорок",""],["50","пятьдесят",""],["60","шестьдесят",""],["70","семьдесят",""],["80","восемьдесят",""],["90","девяносто",""],["100","сто",""],["1 000","тысяча",""],["⚠️ ends in 1","Nominative sg.","один стол — one table"],["⚠️ ends in 2,3,4","Genitive sg.","три стола — three tables"],["⚠️ ends in 5-20","Genitive pl.","пять столов — five tables"]]}
+]},
+{id:"pre",nav:"Предлоги",title:"Prepositions by Case",sub:"Each preposition requires one specific case",tables:[
+{label:"Genitive (кого? чего?)",headers:["Prep.","Meaning","Example","Translation"],rows:[["у","at/possession","у меня есть","I have"],["без","without","без молока","without milk"],["из","from inside","из России","from Russia"],["от","from (person)","от друга","from a friend"],["до","until/up to","до Москвы","up to Moscow"],["после","after","после работы","after work"],["для","for","для тебя","for you"],["около","near/about","около часа","about an hour"]]},
+{label:"Accusative — motion towards",headers:["Prep.","Meaning","Example","Translation"],rows:[["в","into (motion)","в магазин","into the shop"],["на","onto (motion)","на стол","onto the table"],["через","across/in time","через час","in an hour"],["за","behind (motion)","за угол","round the corner"]]},
+{label:"Instrumental (кем? чем?)",headers:["Prep.","Meaning","Example","Translation"],rows:[["с","with","с другом","with a friend"],["над","above","над столом","above the table"],["под","under (location)","под столом","under the table"],["перед","in front of","перед домом","in front of the house"],["между","between","между нами","between us"]]},
+{label:"Prepositional — always with a preposition",headers:["Prep.","Meaning","Example","Translation"],rows:[["в","in (location)","в магазине","in the shop"],["на","on (location)","на столе","on the table"],["о/об","about","о друге","about a friend"]]}
+]},
+{id:"qst",nav:"Вопросы",title:"Question Words",sub:"Вопросительные слова",tables:[
+{label:"All question words",headers:["Russian","Pronunciation","English","Example","Translation"],rows:[["кто","kto","who","Кто это?","Who is this?"],["что","shto","what","Что это?","What is this?"],["где","gde","where (place)","Где ты?","Where are you?"],["куда","kuda","where to","Куда идёшь?","Where are you going?"],["откуда","otkuda","where from","Откуда ты?","Where are you from?"],["когда","kagda","when","Когда?","When?"],["почему","pachemu","why","Почему?","Why?"],["как","kak","how","Как дела?","How are you?"],["какой/какая","kakoy","which/what kind","Какой цвет?","What colour?"],["сколько","skol'ko","how many/much","Сколько стоит?","How much?"],["чей/чья","chey","whose","Чья книга?","Whose book?"]]}
+]},
+{id:"neg",nav:"Отрицание",title:"Negation",sub:"не, нет, никто, ничего, никогда...",tables:[
+{label:"Negative words",headers:["Russian","English","Note","Example","Translation"],rows:[["не","not","before verb/adjective","Я не знаю.","I don't know."],["нет","no/there is no","+ genitive","Нет молока.","There is no milk."],["никто","nobody","needs не before verb","Никто не знает.","Nobody knows."],["ничего","nothing","needs не before verb","Я ничего не знаю.","I know nothing."],["никогда","never","needs не before verb","Я никогда не был.","I was never there."],["нигде","nowhere (place)","needs не","Нигде нет.","It's nowhere."],["никуда","nowhere (direction)","needs не","Никуда не иду.","Going nowhere."]]},
+{label:"⚠️ Double negative is REQUIRED in Russian",headers:["English","Wrong ❌","Correct ✅"],rows:[["Nobody called.","Никто позвонил.","Никто не позвонил."],["I never eat that.","Я никогда ем это.","Я никогда не ем это."],["I saw nothing.","Я ничего видел.","Я ничего не видел."]]}
+]},
+{id:"asp",nav:"Вид глагола",title:"Verbal Aspect",sub:"Every Russian verb exists in two aspects",tables:[
+{label:"Imperfective (НСВ) vs Perfective (СВ) pairs",headers:["Imperfective","Perfective","Meaning"],rows:[["читать","прочитать","to read (ongoing) / to finish reading"],["писать","написать","to write (ongoing) / to write (completed)"],["говорить","сказать","to speak (general) / to say (one thing)"],["делать","сделать","to do (ongoing) / to do (completed)"],["покупать","купить","to buy (habitual) / to buy (once)"],["учить","выучить","to study / to learn (successfully)"],["звонить","позвонить","to call (habitual) / to make a call"],["готовить","приготовить","to be cooking / to cook (finished)"]]},
+{label:"When to use each aspect",headers:["Use Imperfective НСВ when...","Use Perfective СВ when..."],rows:[["action is ongoing/in progress","action is completed — result matters"],["repeated or habitual action","single completed event"],["process matters: «он долго говорил»","emphasis on result: «он наконец сказал»"],["after «начать, продолжать, кончить»","request/command: «Напиши мне!»"]]}
+]}
+];
+/* RU->DE DATA */
+const DD=[
+{id:"pro",nav:"Местоимения",title:"Местоимения / Pronomen",sub:"ich, du, er, sie, es, wir, ihr, sie — личные местоимения",tables:[
+{label:"Именительный падеж (Nominativ)",headers:["Лицо","Немецкий","Произношение","Русский"],rows:[["1 ед.","ich","их","я"],["2 ед. неформ.","du","ду","ты"],["3 ед. м.","er","эр","он"],["3 ед. ж.","sie","зи","она"],["3 ед. ср.","es","эс","оно"],["1 мн.","wir","виР","мы"],["2 мн. неформ.","ihr","иР","вы (несколько)"],["3 мн.","sie","зи","они"],["Вежливое","Sie","Зи (заглавная!)","Вы (официально)"]]},
+{label:"⚠️ «sie» — три значения! Контекст решает всё",headers:["Форма","Значение","Пример","Перевод"],rows:[["sie (строч., ед.)","она","sie schläft","она спит"],["sie (строч., мн.)","они","sie schlafen","они спят"],["Sie (заглавная)","Вы (вежливо)","Sie sprechen gut","Вы хорошо говорите"]]},
+{label:"Местоимения по падежам",headers:["Падеж","ich","du","er","sie (она)","es","wir","ihr","sie/Sie"],rows:[["Nominativ","ich","du","er","sie","es","wir","ihr","sie/Sie"],["Akkusativ","mich","dich","ihn","sie","es","uns","euch","sie/Sie"],["Dativ","mir","dir","ihm","ihr","ihm","uns","euch","ihnen/Ihnen"]]}
+]},
+{id:"art",nav:"Артикли",title:"Артикли / Artikel",sub:"В русском их нет — самое трудное для русских!",tables:[
+{label:"Определённый артикль — по всем падежам",headers:["Падеж","м. (m)","ж. (f)","ср. (n)","мн. (pl)"],rows:[["Nominativ","der","die","das","die"],["Akkusativ","den","die","das","die"],["Dativ","dem","der","dem","den+n"],["Genitiv","des+s","der","des+s","der"]]},
+{label:"Неопределённый артикль — по всем падежам",headers:["Падеж","м. (m)","ж. (f)","ср. (n)","Пример (m)","Перевод"],rows:[["Nominativ","ein","eine","ein","Ein Mann kommt.","Приходит мужчина."],["Akkusativ","einen","eine","ein","Ich sehe einen Mann.","Я вижу мужчину."],["Dativ","einem","einer","einem","Ich helfe einem Mann.","Я помогаю мужчине."],["Genitiv","eines","einer","eines","das Buch eines Mannes","книга мужчины"]]}
+]},
+{id:"cas",nav:"4 Падежа",title:"4 Падежа / 4 Fälle",sub:"В русском 6, в немецком 4 — зато есть артикли вместо окончаний",tables:[
+{label:"Сравнение немецких и русских падежей",headers:["Немецкий","Аналог в русском","Вопрос","Пример"],rows:[["Nominativ","Именительный","кто? что?","Der Hund bellt. — Собака лает."],["Akkusativ","Винительный","кого? что?","Ich kaufe den Hund. — Я покупаю собаку."],["Dativ","Дательный","кому? чему?","Ich gebe dem Hund Futter. — Я даю собаке еду."],["Genitiv","Родительный","чей?","Das Spielzeug des Hundes. — Игрушка собаки."]]},
+{label:"Русские падежи vs немецкие",headers:["Русский падеж","Немецкий эквивалент"],rows:[["Именительный","✅ Nominativ"],["Родительный","✅ Genitiv (или von + Dativ)"],["Дательный","✅ Dativ"],["Винительный","✅ Akkusativ"],["Творительный","❌ Нет — предлоги: mit + Dativ"],["Предложный","❌ Нет — предлоги: in/an/auf + Dativ/Akkusativ"]]}
+]},
+{id:"vrb",nav:"Глаголы",title:"Глаголы / Verben",sub:"Спряжение · неправильные глаголы · Perfekt · порядок слов",tables:[
+{label:"Präsens — правильные глаголы",headers:["Лицо","Оконч.","machen","wohnen","Перевод"],rows:[["ich","-e","mache","wohne","я делаю/живу"],["du","-st","machst","wohnst","ты делаешь/живёшь"],["er/sie/es","-t","macht","wohnt","он/она делает"],["wir","-en","machen","wohnen","мы делаем/живём"],["ihr","-t","macht","wohnt","вы делаете"],["sie/Sie","-en","machen","wohnen","они/Вы делают"]]},
+{label:"Важнейшие неправильные глаголы",headers:["Инфинитив","ich","du","er/sie","wir","ihr","sie","Перевод"],rows:[["sein","bin","bist","ist","sind","seid","sind","быть"],["haben","habe","hast","hat","haben","habt","haben","иметь"],["werden","werde","wirst","wird","werden","werdet","werden","стать"],["können","kann","kannst","kann","können","könnt","können","мочь"],["müssen","muss","musst","muss","müssen","müsst","müssen","должен"],["wollen","will","willst","will","wollen","wollt","wollen","хотеть"],["dürfen","darf","darfst","darf","dürfen","dürft","dürfen","разрешено"],["möchten","möchte","möchtest","möchte","möchten","möchtet","möchten","хотел бы"],["fahren","fahre","fährst","fährt","fahren","fahrt","fahren","ехать"],["gehen","gehe","gehst","geht","gehen","geht","gehen","идти"],["kommen","komme","kommst","kommt","kommen","kommt","kommen","приходить"],["sehen","sehe","siehst","sieht","sehen","seht","sehen","видеть"],["essen","esse","isst","isst","essen","esst","essen","есть"],["trinken","trinke","trinkst","trinkt","trinken","trinkt","trinken","пить"],["sprechen","spreche","sprichst","spricht","sprechen","sprecht","sprechen","говорить"],["lesen","lese","liest","liest","lesen","lest","lesen","читать"],["wissen","weiß","weißt","weiß","wissen","wisst","wissen","знать (факт)"]]},
+{label:"⭐ Порядок слов — главное отличие от русского!",headers:["Правило","Пример","Перевод"],rows:[["Глагол ВСЕГДА на 2-м месте","Ich lerne Deutsch.","Я учу немецкий."],["Даже если 1-е место занято","Heute lerne ich Deutsch.","Сегодня я учу немецкий."],["В вопросе глагол на 1-м месте","Lernst du Deutsch?","Ты учишь немецкий?"],["В придаточном глагол — в КОНЕЦ","...weil ich Deutsch lerne.","...потому что я учу немецкий."],["Разделяемая приставка — в конец","Ich mache die Tür auf.","Я открываю дверь."]]},
+{label:"Perfekt — прошедшее разговорное",headers:["Правило","Пример","Перевод"],rows:[["С haben: большинство глаголов","Ich habe gegessen.","Я поел."],["С sein: движение из А в Б","Ich bin gefahren.","Я поехал."],["С sein: изменение состояния","Er ist aufgewacht.","Он проснулся."]]}
+]},
+{id:"pre",nav:"Предлоги",title:"Предлоги / Präpositionen",sub:"Каждый предлог требует определённого падежа",tables:[
+{label:"Только с Akkusativ",headers:["Предлог","Перевод","Пример","Перевод"],rows:[["durch","через","durch den Park","через парк"],["für","для","für dich","для тебя"],["gegen","против/около","gegen 5 Uhr","около 5 часов"],["ohne","без","ohne dich","без тебя"],["um","вокруг/в (время)","um 8 Uhr","в 8 часов"],["bis","до","bis Montag","до понедельника"]]},
+{label:"Только с Dativ",headers:["Предлог","Перевод","Пример","Перевод"],rows:[["aus","из","aus Russland","из России"],["bei","у/рядом","bei mir","у меня (дома)"],["mit","с/на транспорте","mit dem Auto","на машине"],["nach","в (страны)/после","nach Berlin","в Берлин"],["seit","с (момента)/уже","seit 3 Jahren","уже 3 года"],["von","от/о","von dir","от тебя"],["zu","к/в","zu Hause","дома"],["außer","кроме","außer mir","кроме меня"]]},
+{label:"⭐ Двойные предлоги: Dativ (ГДЕ?) vs Akkusativ (КУДА?)",headers:["Предлог","+ Dativ (где?)","Пример","+ Akkusativ (куда?)","Пример"],rows:[["in","в (есть)","in der Schule — в школе","в (идёт)","in die Schule — в школу"],["an","у (вертик.)","an der Wand — на стене","к (движ.)","an die Wand — на стену"],["auf","на (гориз.)","auf dem Tisch — на столе","на (кладёт)","auf den Tisch — на стол"],["über","над","über dem Tisch — над столом","через","über den Tisch — через стол"],["unter","под","unter dem Tisch — под столом","под (движ.)","unter den Tisch — под стол"],["vor","перед","vor der Tür — перед дверью","перед (движ.)","vor die Tür — перед дверь"],["hinter","за","hinter dem Haus — за домом","за (движ.)","hinter das Haus — за дом"]]}
+]},
+{id:"qst",nav:"Вопросы",title:"Вопросительные слова / Fragewörter",sub:"Все вопросы с примерами",tables:[
+{label:"Полная таблица",headers:["Немецкий","Произношение","Русский","Пример","Перевод"],rows:[["wer","вэр","кто (Nom.)","Wer bist du?","Кто ты?"],["wen","вэн","кого (Akk.)","Wen siehst du?","Кого видишь?"],["wem","вэм","кому (Dat.)","Wem gibst du es?","Кому даёшь?"],["was","вас","что","Was machst du?","Что делаешь?"],["wo","во","где","Wo wohnst du?","Где живёшь?"],["wohin","вохин","куда","Wohin gehst du?","Куда идёшь?"],["woher","вохэр","откуда","Woher kommst du?","Откуда ты?"],["wann","ван","когда","Wann kommst du?","Когда придёшь?"],["warum","варум","почему","Warum lachst du?","Почему смеёшься?"],["wie","ви","как","Wie heißt du?","Как тебя зовут?"],["wie viel","ви фил","сколько","Wie viel kostet das?","Сколько стоит?"],["welch-","вэльх","какой","Welches Buch?","Какая книга?"]]}
+]},
+{id:"num",nav:"Числа",title:"Числа / Zahlen",sub:"Числительные по-немецки",tables:[
+{label:"0–20",headers:["#","Немецкий","Произношение"],rows:[["0","null","нуль"],["1","eins/ein-","айнс"],["2","zwei","цвай"],["3","drei","драй"],["4","vier","фир"],["5","fünf","фюнф"],["6","sechs","зэкс"],["7","sieben","зибен"],["8","acht","ахт"],["9","neun","нойн"],["10","zehn","цэн"],["11","elf","эльф"],["12","zwölf","цвёльф"],["13","dreizehn","драйцэн"],["14","vierzehn","фирцэн"],["15","fünfzehn","фюнфцэн"],["16","sechzehn","зэхцэн"],["17","siebzehn","зипцэн"],["18","achtzehn","ахтцэн"],["19","neunzehn","нойнцэн"],["20","zwanzig","цванциг"]]},
+{label:"Десятки и особенности",headers:["#","Немецкий","Заметка"],rows:[["21","einundzwanzig","⚠️ Сначала единицы, потом десятки!"],["30","dreißig","—"],["40","vierzig","—"],["50","fünfzig","—"],["60","sechzig","—"],["70","siebzig","—"],["80","achtzig","—"],["90","neunzig","—"],["100","hundert","—"],["1 000","tausend","—"]]}
+]},
+{id:"neg",nav:"Отрицание",title:"Отрицание / Verneinung",sub:"nicht и kein — два главных отрицания",tables:[
+{label:"nicht vs kein",headers:["Слово","Когда?","Пример","Перевод"],rows:[["nicht","отрицание глагола/наречия","Ich schlafe nicht.","Я не сплю."],["nicht","перед конкр. сущ. с опр. артиклем","Das ist nicht der Lehrer.","Это не тот учитель."],["kein/keine","сущ. без или с неопр. артиклем","Ich habe kein Geld.","У меня нет денег."]]},
+{label:"Другие отрицательные слова",headers:["Немецкий","Русский","Пример","Перевод"],rows:[["nie/niemals","никогда","Ich gehe nie dorthin.","Я туда никогда не пойду."],["niemand","никто","Niemand weiß es.","Никто не знает."],["nichts","ничего","Ich sehe nichts.","Я ничего не вижу."],["weder...noch","ни...ни","weder gut noch schlecht","ни хорошо, ни плохо"],["noch nicht","ещё не","noch nicht fertig","ещё не готово"],["nicht mehr","больше не","nicht mehr hier","больше не здесь"]]}
+]}
+];
+/* EN->RU DATA */
+const DE=[
+{id:"alp",nav:"Alphabet",title:"The Cyrillic Alphabet",sub:"33 letters — most sounds have a close English equivalent",tables:[
+{label:"⚠️ Danger zone — look like English but sound DIFFERENT",headers:["Cyrillic","Sounds like","NOT like","Example"],rows:[["В в","V","B","вот — here is"],["Е е","YE","E","есть — there is"],["Н н","N","H","нет — no"],["Р р","R (rolled)","P","рот — mouth"],["С с","S","C","сон — sleep"],["У у","OO","Y","ум — mind"],["Х х","KH (as in loch)","X","хлеб — bread"]]},
+{label:"Letters with no close English sound",headers:["Cyrillic","Sound","Closest English","Example"],rows:[["Ж ж","[zh]","'s' in measure","жить — to live"],["Ц ц","[ts]","'ts' in bits","цвет — colour"],["Ч ч","[ch]","'ch' in church","час — hour"],["Ш ш","[sh]","'sh' in shop","школа — school"],["Щ щ","[shch]","'sh-ch' merged","щи — soup"],["Ы ы","[y]","no English equiv.","ты — you"],["Ъ ъ","[hard sign]","silent separator","объект — object"],["Ь ь","[soft sign]","silent softener","мать — mother"],["Э э","[e]","'e' in met","это — this"],["Ю ю","[yu]","'yu' in yule","юг — south"],["Я я","[ya]","'ya' in yard","я — I"]]}
+]},
+{id:"pro",nav:"Pronouns",title:"Personal Pronouns",sub:"Russian pronouns decline across 6 cases — unlike English",tables:[
+{label:"Subject pronouns (Nominative)",headers:["Person","Russian","Pronunciation","English"],rows:[["1st sg.","я","ya","I"],["2nd sg. informal","ты","ty","you"],["3rd sg. masc.","он","on","he"],["3rd sg. fem.","она","ana","she"],["3rd sg. neuter","оно","ano","it"],["1st pl.","мы","my","we"],["2nd pl./formal","вы","vy","you (pl./polite)"],["3rd pl.","они","ani","they"]]},
+{label:"All 6 cases — English has traces in he/him, she/her, they/them",headers:["Case","я (I)","ты (you)","он (he)","она (she)","мы (we)","вы (you pl.)","они (they)"],rows:[["Nominative (subject)","я","ты","он","она","мы","вы","они"],["Genitive (of/from)","меня","тебя","его","её","нас","вас","их"],["Dative (to/for)","мне","тебе","ему","ей","нам","вам","им"],["Accusative (object)","меня","тебя","его","её","нас","вас","их"],["Instrumental (with/by)","мной","тобой","им","ей","нами","вами","ими"],["Prepositional (about/in)","мне","тебе","нём","ней","нас","вас","них"]]}
+]},
+{id:"cas",nav:"6 Cases",title:"The 6 Cases",sub:"The biggest challenge for English speakers — English has almost no case system",tables:[
+{label:"What each case does",headers:["Case","Russian name","Question","Use","Example"],rows:[["Nominative","Именительный","кто? что?","Subject — who does the action","Кот спит. — The cat sleeps."],["Genitive","Родительный","кого? чего?","Possession / absence / 'of'","книга кота — the cat's book"],["Dative","Дательный","кому? чему?","Indirect object — 'to/for'","Дай коту молоко. — Give the cat milk."],["Accusative","Винительный","кого? что?","Direct object","Я вижу кота. — I see the cat."],["Instrumental","Творительный","кем? чем?","Means / tool / 'with/by'","Пишу ручкой. — I write with a pen."],["Prepositional","Предложный","о ком? о чём?","Location or topic","в доме — in the house"]]},
+{label:"How «кот» (cat, masculine) changes across all 6 cases",headers:["Case","Form","Example","Translation"],rows:[["Nominative","кот","Кот спит.","The cat sleeps."],["Genitive","кота","У меня нет кота.","I have no cat."],["Dative","коту","Я дал коту молоко.","I gave the cat milk."],["Accusative","кота","Я вижу кота.","I see the cat."],["Instrumental","котом","Я играю с котом.","I play with the cat."],["Prepositional","коте","Я думаю о коте.","I think about the cat."]]},
+{label:"⭐ Key differences from English",headers:["English approach","Russian approach"],rows:[["Word order shows role: 'cat sees dog' ≠ 'dog sees cat'","Case endings show role — word order is very flexible!"],["'The cat' stays 'the cat' everywhere","The word itself changes: кот → кота → коту..."],["'I have a cat' expressed as a verb","«У меня есть кот» — literally: At me there is a cat"],["Preposition 'of' for possession: 'the cat's book'","Genitive case suffix: книга кота"],["No noun gender — 'the cat' for any cat","Every noun has gender: masculine/feminine/neuter"]]}
+]},
+{id:"nou",nav:"Nouns",title:"Noun Genders",sub:"Every Russian noun is masculine, feminine or neuter — memorise the gender with each word",tables:[
+{label:"How to identify gender from the ending",headers:["Gender","Typical ending","Examples","Tricky exceptions"],rows:[["Masculine (м)","consonant, -й, -ь","стол (table), музей (museum), день (day)","дядя (uncle) = masculine despite -а!"],["Feminine (ж)","-а, -я, -ь","книга (book), земля (earth), ночь (night)","путь (path) = masculine despite -ь!"],["Neuter (ср)","-о, -е","окно (window), море (sea)","время (time) = neuter, irregular"]]},
+{label:"Plural — Nominative case",headers:["Gender","Singular","Plural ending","Example sg.","Example pl."],rows:[["Masculine (consonant)","consonant","-ы/-и","стол","столы"],["Masculine (-й)","-й","-и","музей","музеи"],["Feminine (-а)","-а","-ы/-и","книга","книги"],["Feminine (-я)","-я","-и","семья","семьи"],["Neuter (-о)","-о","-а","окно","окна"],["Neuter (-е)","-е","-я","море","моря"]]}
+]},
+{id:"vrb",nav:"Verbs",title:"Verb Conjugation",sub:"Two types · gender in past tense · verbal aspect",tables:[
+{label:"Type 1 (-ать/-ять) — читать (to read)",headers:["Person","Ending","Russian","English"],rows:[["я (I)","-ю","читаю","I read/am reading"],["ты (you)","-ешь","читаешь","you read"],["он/она (he/she)","-ет","читает","he/she reads"],["мы (we)","-ем","читаем","we read"],["вы (you pl.)","-ете","читаете","you (pl.) read"],["они (they)","-ют","читают","they read"]]},
+{label:"Type 2 (-ить/-еть) — говорить (to speak)",headers:["Person","Ending","Russian","English"],rows:[["я","-ю","говорю","I speak"],["ты","-ишь","говоришь","you speak"],["он/она","-ит","говорит","he/she speaks"],["мы","-им","говорим","we speak"],["вы","-ите","говорите","you (pl.) speak"],["они","-ят","говорят","they speak"]]},
+{label:"Essential irregular verbs",headers:["Infinitive","я","ты","он/она","мы","вы","они","Meaning"],rows:[["быть","(есть)","(есть)","есть","(есть)","(есть)","(есть)","to be"],["идти","иду","идёшь","идёт","идём","идёте","идут","to go (walking)"],["ехать","еду","едешь","едет","едем","едете","едут","to go (vehicle)"],["хотеть","хочу","хочешь","хочет","хотим","хотите","хотят","to want"],["мочь","могу","можешь","может","можем","можете","могут","can"],["знать","знаю","знаешь","знает","знаем","знаете","знают","to know"],["есть","ем","ешь","ест","едим","едите","едят","to eat"],["пить","пью","пьёшь","пьёт","пьём","пьёте","пьют","to drink"],["любить","люблю","любишь","любит","любим","любите","любят","to love/like"],["видеть","вижу","видишь","видит","видим","видите","видят","to see"],["жить","живу","живёшь","живёт","живём","живёте","живут","to live"],["давать","даю","даёшь","даёт","даём","даёте","дают","to give"]]},
+{label:"⚠️ Past tense agrees with subject gender — unique to Russian!",headers:["Subject","Ending","читать (to read)","говорить (to speak)"],rows:[["он / masc. noun","-л","читал","говорил"],["она / fem. noun","-ла","читала","говорила"],["оно / neuter noun","-ло","читало","говорило"],["они / мы / вы (plural)","-ли","читали","говорили"]]},
+{label:"⭐ Verbal Aspect — the concept that doesn't exist in English",headers:["Imperfective НСВ (ongoing/habitual)","Perfective СВ (completed/result)","Meaning pair"],rows:[["читать","прочитать","to read (ongoing) / to finish reading"],["писать","написать","to write (ongoing) / to write (and finish)"],["говорить","сказать","to speak (general) / to say (one statement)"],["делать","сделать","to do (ongoing) / to do (and complete)"],["покупать","купить","to shop (habit) / to buy (once)"],["учить","выучить","to study / to learn (successfully)"]]}
+]},
+{id:"num",nav:"Numbers",title:"Numbers — Числа",sub:"And the tricky counting rules that don't exist in English",tables:[
+{label:"0–20",headers:["#","Russian","Pronunciation"],rows:[["0","ноль","nol'"],["1","один/одна/одно","adin/adna/adno"],["2","два/две","dva/dve"],["3","три","tri"],["4","четыре","chetyre"],["5","пять","pyat'"],["6","шесть","shest'"],["7","семь","sem'"],["8","восемь","vosem'"],["9","девять","devyat'"],["10","десять","desyat'"],["11","одиннадцать","odinnadtsat'"],["12","двенадцать","dvenadtsat'"],["13","тринадцать","trinadtsat'"],["14","четырнадцать","chetyrnadtsat'"],["15","пятнадцать","pyatnadtsat'"],["16","шестнадцать","shestnadtsat'"],["17","семнадцать","semnadtsat'"],["18","восемнадцать","vosemnadtsat'"],["19","девятнадцать","devyatnadtsat'"],["20","двадцать","dvadtsat'"]]},
+{label:"Tens and hundreds",headers:["#","Russian","Pronunciation"],rows:[["30","тридцать","tridtsat'"],["40","сорок","sorok"],["50","пятьдесят","pyat'desyat"],["60","шестьдесят","shest'desyat"],["70","семьдесят","sem'desyat"],["80","восемьдесят","vosem'desyat"],["90","девяносто","devyanosto"],["100","сто","sto"],["200","двести","dvesti"],["500","пятьсот","pyat'sot"],["1 000","тысяча","tysyacha"],["1 000 000","миллион","million"]]},
+{label:"⚠️ Counting rules — nouns change form after numbers",headers:["Number ends in","Noun form","Example"],rows:[["1 (один)","Nominative singular","один стол — one table"],["2, 3, 4","Genitive singular","три стола — three tables"],["5–20","Genitive plural","пять столов — five tables"],["21, 31... (resets)","Nominative singular","двадцать один стол"],["22, 23, 24...","Genitive singular","двадцать два стола"]]}
+]},
+{id:"pre",nav:"Prepositions",title:"Prepositions by Case",sub:"Russian prepositions always require a specific case",tables:[
+{label:"Genitive prepositions",headers:["Prep.","Meaning","Example","Translation"],rows:[["у","at/possession","у меня есть кот","I have a cat"],["без","without","без тебя","without you"],["из","from inside","из России","from Russia"],["от","from (person)","от друга","from a friend"],["до","until/up to","до пяти часов","until five o'clock"],["после","after","после урока","after the lesson"],["для","for","для тебя","for you"],["около","near/approximately","около часа","about an hour"]]},
+{label:"Accusative prepositions — motion towards",headers:["Prep.","Meaning","Example","Translation"],rows:[["в","into (motion)","в магазин","into the shop"],["на","onto (motion)","на стол","onto the table"],["за","behind (motion)","за угол","around the corner"],["через","across/in time","через час","in an hour"]]},
+{label:"Instrumental prepositions",headers:["Prep.","Meaning","Example","Translation"],rows:[["с","with (together)","с другом","with a friend"],["над","above","над городом","above the city"],["под","under (location)","под столом","under the table"],["перед","in front of","перед домом","in front of the house"],["между","between","между нами","between us"]]},
+{label:"Prepositional prepositions — location and topic",headers:["Prep.","Meaning","Example","Translation"],rows:[["в","in (location)","в магазине","in the shop"],["на","on (location)","на столе","on the table"],["о/об","about","о чём ты?","what are you on about?"]]}
+]},
+{id:"qst",nav:"Questions",title:"Question Words",sub:"Вопросительные слова — Russian question words",tables:[
+{label:"All question words with examples",headers:["Russian","Pronunciation","English","Example","Translation"],rows:[["кто","kto","who","Кто это?","Who is this?"],["что","shto","what","Что это?","What is this?"],["где","gde","where (place)","Где ты?","Where are you?"],["куда","kuda","where to","Куда идёшь?","Where are you going?"],["откуда","otkuda","where from","Откуда ты?","Where are you from?"],["когда","kagda","when","Когда?","When?"],["почему","pachemu","why","Почему нет?","Why not?"],["зачем","zachem","what for","Зачем это?","What is this for?"],["как","kak","how","Как дела?","How are you?"],["какой/какая","kakoy","which/what kind","Какой город?","Which city?"],["сколько","skol'ko","how many/much","Сколько лет?","How old are you?"],["чей/чья","chey","whose","Чья книга?","Whose book?"]]}
+]},
+{id:"neg",nav:"Negation",title:"Negation",sub:"не, нет — and why Russian double negatives are NOT a mistake",tables:[
+{label:"Core negative words",headers:["Russian","Pronunciation","English","Example","Translation"],rows:[["не","nye","not","Я не знаю.","I don't know."],["нет","nyet","no/there is no","Нет молока.","There is no milk."],["никто","nikto","nobody","Никто не знает.","Nobody knows."],["ничего","nichevo","nothing","Я ничего не знаю.","I know nothing."],["никогда","nikagda","never","Я никогда не был.","I was never there."],["нигде","nigde","nowhere (place)","Нигде нет.","It's nowhere."],["никуда","nikuda","nowhere (direction)","Я никуда не иду.","I'm going nowhere."],["ни...ни","ni...ni","neither...nor","Ни да, ни нет.","Neither yes nor no."]]},
+{label:"⭐ Double negatives are OBLIGATORY in Russian",headers:["English (single neg. = correct)","Russian (double neg. = correct)","Translation"],rows:[["Nobody called.","Никто не позвонил.","Nobody called."],["I never eat that.","Я никогда не ем это.","I never eat that."],["I saw nothing.","Я ничего не видел.","I saw nothing."],["Nobody knows anything.","Никто ничего не знает.","Triple neg. — fully correct!"]]}
+]},
+{id:"dif",nav:"Key Differences",title:"Key Differences from English",sub:"What will genuinely surprise an English speaker learning Russian",tables:[
+{label:"10 things English doesn't have that Russian does",headers:["Feature","English","Russian","Example"],rows:[["Case system","none — word order rules","6 cases change word endings","кот → кота → коту → котом..."],["Noun gender","none","every noun is M/F/N","стол (m), книга (f), окно (n)"],["Verb aspect","no equivalent","every verb is impf. or perf.","читать vs прочитать"],["Past tense gender","none","verb agrees with subject gender","он читал / она читала"],["'To have'","verb: 'I have'","spatial: «У меня есть»","У меня есть кот."],["Articles","a/an/the everywhere","no articles at all!","кот = a cat / the cat"],["Flexible word order","fixed Subject-Verb-Object","free — cases carry meaning","Кота вижу я. = I see the cat."],["Double negatives","wrong in standard English","compulsory in Russian","Никто не знает."],["Soft/hard consonants","no distinction","ь softens the consonant","брат vs брать"],["Aspect system","no equivalent","every verb has two forms","читать / прочитать"]]}
+]}
+];
+/* DE->RU DATA */
+const DG=[
+{id:"alp",nav:"Alphabet",title:"Das kyrillische Alphabet",sub:"33 Buchstaben — viele Laute haben ein deutsches Äquivalent",tables:[
+{label:"⚠️ FALSCHE FREUNDE — sehen wie deutsche Buchstaben aus, klingen aber anders!",headers:["Kyrillisch","Klingt wie","NICHT wie","Beispiel"],rows:[["В в","W","B","вот — hier ist"],["Е е","JE","E","есть — es gibt"],["Н н","N","H","нет — nein"],["Р р","R (gerollt)","P","рот — Mund"],["С с","S (scharf)","C","сон — Schlaf"],["У у","U","Y","ум — Verstand"],["Х х","CH (wie in Bach)","X","хлеб — Brot"]]},
+{label:"Neue Buchstaben — kein direktes deutsches Äquivalent",headers:["Kyrillisch","Laut","Am nächsten im Deutschen","Beispiel"],rows:[["Ж ж","[zh]","frz. 'j' in Jour","жить — leben"],["Ц ц","[ts]","'ts' in Katze","цвет — Farbe"],["Ч ч","[tsch]","'tsch' in Deutsch","час — Stunde"],["Ш ш","[sch]","'sch' in Schule","школа — Schule"],["Щ щ","[schtsch]","frisch + Schuhe","щи — Kohlsuppe"],["Ы ы","[y]","kein dt. Äquiv.","ты — du"],["Ъ ъ","[Hartzeichen]","kein Laut — trennt Silben","объект — Objekt"],["Ь ь","[Weichzeichen]","kein Laut — erweicht Konsonant","мать — Mutter"],["Э э","[e]","'e' in Bett","это — das/dies"],["Ю ю","[ju]","'ju' in Jura","юг — Süden"],["Я я","[ja]","'ja' in ja","я — ich"]]}
+]},
+{id:"pro",nav:"Pronomen",title:"Personalpronomen",sub:"Ähnlich wie im Deutschen — aber 6 Fälle statt 4",tables:[
+{label:"Nominativ — Subjektpronomen",headers:["Person","Russisch","Aussprache","Deutsch"],rows:[["1. Sg.","я","ja","ich"],["2. Sg. informell","ты","ty","du"],["3. Sg. m.","он","on","er"],["3. Sg. f.","она","ana","sie"],["3. Sg. n.","оно","ano","es"],["1. Pl.","мы","my","wir"],["2. Pl./förmlich","вы","vy","ihr / Sie"],["3. Pl.","они","ani","sie"]]},
+{label:"Alle 6 Fälle — Vergleich Deutsch (4) vs Russisch (6)",headers:["Fall (DE)","Fall (RU)","я (ich)","ты (du)","он (er)","она (sie)","мы (wir)","вы (ihr)","они (sie)"],rows:[["Nominativ","Именит.","я","ты","он","она","мы","вы","они"],["Genitiv","Родит.","меня","тебя","его","её","нас","вас","их"],["Dativ","Дат.","мне","тебе","ему","ей","нам","вам","им"],["Akkusativ","Винит.","меня","тебя","его","её","нас","вас","их"],["Instrumental","Твор.","мной","тобой","им","ей","нами","вами","ими"],["Präposit.","Предл.","мне","тебе","нём","ней","нас","вас","них"]]}
+]},
+{id:"cas",nav:"6 Fälle",title:"Die 6 russischen Fälle",sub:"Deutsche haben 4 Fälle — Russisch hat 6. Zwei neue kommen dazu.",tables:[
+{label:"Vergleich aller Fälle Deutsch vs Russisch",headers:["Deutsch","Russisch","Frage","Verwendung","Beispiel"],rows:[["Nominativ","Именительный","кто? что?","Subjekt","Кот спит. — Die Katze schläft."],["Genitiv","Родительный","кого? чего?","Besitz, Verneinung","книга кота — das Buch der Katze"],["Dativ","Дательный","кому? чему?","indirektes Objekt","Я дал коту молоко. — Ich gab der Katze Milch."],["Akkusativ","Винительный","кого? что?","direktes Objekt","Я вижу кота. — Ich sehe die Katze."],["kein Äquivalent","Творительный","кем? чем?","Mittel/Begleitung","Я пишу ручкой. — Ich schreibe mit dem Stift."],["kein Äquivalent","Предложный","о ком? о чём?","Ort/Thema","в доме — im Haus"]]},
+{label:"Wie sich «кот» (Katze, mask.) durch alle Fälle verändert",headers:["Fall","Form","Beispielsatz","Übersetzung"],rows:[["Nominativ","кот","Кот спит.","Die Katze schläft."],["Genitiv","кота","У меня нет кота.","Ich habe keine Katze."],["Dativ","коту","Я дал коту молоко.","Ich gab der Katze Milch."],["Akkusativ","кота","Я вижу кота.","Ich sehe die Katze."],["Instrumental","котом","Я играю с котом.","Ich spiele mit der Katze."],["Präpositionalis","коте","Я думаю о коте.","Ich denke an die Katze."]]},
+{label:"⭐ Hauptunterschiede Deutsch vs Russisch",headers:["Im Deutschen","Im Russischen"],rows:[["4 Fälle (Nom./Gen./Dat./Akk.)","6 Fälle — zusätzlich Instrumental und Präpositionalis"],["Artikel (der/die/das) zeigen den Fall","Keine Artikel! Wortendungen zeigen den Fall"],["Wortstellung relativ fest","Wortstellung sehr frei — Fälle tragen die Bedeutung"],["Ich habe eine Katze (haben als Verb)","У меня есть кот — räumlicher Ausdruck für Besitz"],["Doppelte Verneinung ist falsch","Doppelte Verneinung ist PFLICHT: Никто не знает."]]}
+]},
+{id:"nou",nav:"Substantive",title:"Substantivgeschlechter",sub:"Ähnlich wie im Deutschen — aber keine Artikel und andere Endungen",tables:[
+{label:"Geschlecht an der Endung erkennen",headers:["Geschlecht","Typische Endung","Beispiele","Ausnahmen"],rows:[["Maskulinum (м)","Konsonant, -й, -ь","стол (Tisch), музей (Museum), день (Tag)","дядя (Onkel) = mask. trotz -а!"],["Femininum (ж)","-а, -я, -ь","книга (Buch), земля (Erde), ночь (Nacht)","путь (Weg) = mask. trotz -ь!"],["Neutrum (ср)","-о, -е","окно (Fenster), море (Meer)","время (Zeit) = Neutrum, unregelm."]]},
+{label:"Pluralbildung — Nominativ",headers:["Typ","Endung","Sg. Beispiel","Pl. Beispiel","Übersetzung"],rows:[["Mask. (Kons.)","+ ы/и","стол","столы","Tisch/Tische"],["Mask. (-й)","→ и","музей","музеи","Museum/Museen"],["Fem. (-а)","→ ы/и","книга","книги","Buch/Bücher"],["Fem. (-я)","→ и","семья","семьи","Familie/Familien"],["Neutr. (-о)","→ а","окно","окна","Fenster (Sg./Pl.)"],["Neutr. (-е)","→ я","море","моря","Meer/Meere"]]}
+]},
+{id:"vrb",nav:"Verben",title:"Verbkonjugation",sub:"Zwei Typen · Vergangenheit nach Genus · Verbalaspekt",tables:[
+{label:"Typ 1 (-ать/-ять) — читать (lesen)",headers:["Person","Endung","Russisch","Deutsch"],rows:[["я (ich)","-ю","читаю","ich lese"],["ты (du)","-ешь","читаешь","du liest"],["он/она (er/sie)","-ет","читает","er/sie liest"],["мы (wir)","-ем","читаем","wir lesen"],["вы (ihr)","-ете","читаете","ihr lest"],["они (sie)","-ют","читают","sie lesen"]]},
+{label:"Typ 2 (-ить/-еть) — говорить (sprechen)",headers:["Person","Endung","Russisch","Deutsch"],rows:[["я","-ю","говорю","ich spreche"],["ты","-ишь","говоришь","du sprichst"],["он/она","-ит","говорит","er/sie spricht"],["мы","-им","говорим","wir sprechen"],["вы","-ите","говорите","ihr sprecht"],["они","-ят","говорят","sie sprechen"]]},
+{label:"Wichtigste unregelmäßige Verben",headers:["Infinitiv","я","ты","он/она","мы","вы","они","Deutsch"],rows:[["быть (sein)","(есть)","(есть)","есть","(есть)","(есть)","(есть)","sein"],["идти (gehen)","иду","идёшь","идёт","идём","идёте","идут","gehen (zu Fuß)"],["ехать (fahren)","еду","едешь","едет","едем","едете","едут","fahren"],["хотеть (wollen)","хочу","хочешь","хочет","хотим","хотите","хотят","wollen"],["мочь (können)","могу","можешь","может","можем","можете","могут","können"],["знать (wissen)","знаю","знаешь","знает","знаем","знаете","знают","wissen"],["есть (essen)","ем","ешь","ест","едим","едите","едят","essen"],["пить (trinken)","пью","пьёшь","пьёт","пьём","пьёте","пьют","trinken"],["любить (lieben)","люблю","любишь","любит","любим","любите","любят","lieben/mögen"],["видеть (sehen)","вижу","видишь","видит","видим","видите","видят","sehen"],["жить (leben)","живу","живёшь","живёт","живём","живёте","живут","wohnen/leben"],["давать (geben)","даю","даёшь","даёт","даём","даёте","дают","geben"]]},
+{label:"⚠️ Vergangenheit richtet sich nach dem Genus des Subjekts!",headers:["Subjekt","Endung","читать (lesen)","говорить (sprechen)"],rows:[["он / mask. Subst.","-л","читал","говорил"],["она / fem. Subst.","-ла","читала","говорила"],["оно / neutr. Subst.","-ло","читало","говорило"],["они / wir / ihr","-ли","читали","говорили"]]},
+{label:"⭐ Verbalaspekt — kein Äquivalent im Deutschen",headers:["Imperfektiv НСВ (Prozess)","Perfektiv СВ (Ergebnis)","Bedeutung"],rows:[["читать","прочитать","lesen (gerade) / zu Ende lesen"],["писать","написать","schreiben (gerade) / fertigschreiben"],["говорить","сказать","sprechen (allg.) / etwas sagen (abgeschl.)"],["делать","сделать","machen (Prozess) / fertigmachen"],["покупать","купить","einkaufen (Gewohnheit) / kaufen (einmalig)"],["учить","выучить","lernen (Prozess) / gelernt haben (Ergebnis)"]]}
+]},
+{id:"num",nav:"Zahlen",title:"Zahlen / Числа",sub:"Grundzahlen und Zählregeln",tables:[
+{label:"0–20",headers:["#","Russisch","Aussprache"],rows:[["0","ноль","nol'"],["1","один/одна/одно","adin/adna/adno"],["2","два/две","dva/dve"],["3","три","tri"],["4","четыре","tschetyre"],["5","пять","pjat'"],["6","шесть","schest'"],["7","семь","sjem'"],["8","восемь","wosjem'"],["9","девять","dewjat'"],["10","десять","desjat'"],["11","одиннадцать","odinnadtsat'"],["12","двенадцать","dwenadtsat'"],["13","тринадцать","trinadtsat'"],["14","четырнадцать","tschetyrnadtsat'"],["15","пятнадцать","pjatnadtsat'"],["16","шестнадцать","schestnadtsat'"],["17","семнадцать","sjemnadtsat'"],["18","восемнадцать","wosemnadtsat'"],["19","девятнадцать","dewjatnadtsat'"],["20","двадцать","dwadtsat'"]]},
+{label:"Zehner, Hunderter und Zählregeln",headers:["#","Russisch","Hinweis"],rows:[["30","тридцать",""],["40","сорок",""],["50","пятьдесят",""],["100","сто",""],["1 000","тысяча",""],["⚠️ endet auf 1","Nominativ Sg.","один стол — ein Tisch"],["⚠️ endet auf 2,3,4","Genitiv Sg.","три стола — drei Tische"],["⚠️ endet auf 5-20","Genitiv Pl.","пять столов — fünf Tische"]]}
+]},
+{id:"pre",nav:"Präpositionen",title:"Präpositionen nach Fällen",sub:"Wie im Deutschen — aber andere Fälle und keine Artikel",tables:[
+{label:"Genitiv-Präpositionen",headers:["Präp.","Deutsch","Beispiel","Übersetzung"],rows:[["у","bei (Besitz)","у меня есть кот","ich habe eine Katze"],["без","ohne","без тебя","ohne dich"],["из","aus/von","из России","aus Russland"],["от","von (Person)","от друга","von einem Freund"],["до","bis","до пяти часов","bis fünf Uhr"],["после","nach","после урока","nach der Stunde"],["для","für","для тебя","für dich"],["около","bei/ungefähr","около часа","ungefähr eine Stunde"]]},
+{label:"Akkusativ — Bewegung/Richtung",headers:["Präp.","Deutsch","Beispiel","Übersetzung"],rows:[["в","in (Bewegung)","в магазин","in den Laden"],["на","auf (Bewegung)","на стол","auf den Tisch"],["за","hinter (Bewegung)","за угол","um die Ecke"],["через","durch/in (Zeit)","через час","in einer Stunde"]]},
+{label:"Instrumental-Präpositionen",headers:["Präp.","Deutsch","Beispiel","Übersetzung"],rows:[["с","mit","с другом","mit einem Freund"],["над","über (Ort)","над столом","über dem Tisch"],["под","unter (Ort)","под столом","unter dem Tisch"],["перед","vor","перед домом","vor dem Haus"],["между","zwischen","между нами","zwischen uns"]]},
+{label:"Präpositionalis — Ort und Thema",headers:["Präp.","Deutsch","Beispiel","Übersetzung"],rows:[["в","in (Ort)","в магазине","im Laden"],["на","auf (Ort)","на столе","auf dem Tisch"],["о/об","über/von","о чём ты?","wovon redest du?"]]}
+]},
+{id:"qst",nav:"Fragewörter",title:"Fragewörter / Вопросительные слова",sub:"Alle russischen Fragewörter mit Beispielen",tables:[
+{label:"Vollständige Tabelle",headers:["Russisch","Aussprache","Deutsch","Beispiel","Übersetzung"],rows:[["кто","kto","wer (Nom.)","Кто это?","Wer ist das?"],["кого","kavo","wen (Akk.)","Кого видишь?","Wen siehst du?"],["кому","komu","wem (Dat.)","Кому дал?","Wem hast du gegeben?"],["что","schto","was","Что это?","Was ist das?"],["где","gdje","wo","Где ты?","Wo bist du?"],["куда","kuda","wohin","Куда идёшь?","Wohin gehst du?"],["откуда","otkuda","woher","Откуда ты?","Woher kommst du?"],["когда","kagda","wann","Когда?","Wann?"],["почему","pachemu","warum","Почему нет?","Warum nicht?"],["как","kak","wie","Как дела?","Wie geht's?"],["какой/какая","kakoy","welch-","Какой город?","Welche Stadt?"],["сколько","skol'ko","wie viel","Сколько лет?","Wie alt bist du?"],["чей/чья","tschey","wessen","Чья книга?","Wessen Buch?"]]}
+]},
+{id:"neg",nav:"Verneinung",title:"Verneinung / Отрицание",sub:"не und нет — und warum doppelte Verneinung Pflicht ist",tables:[
+{label:"Negative Wörter",headers:["Russisch","Aussprache","Deutsch","Beispiel","Übersetzung"],rows:[["не","nje","nicht","Я не знаю.","Ich weiß es nicht."],["нет","njet","nein/es gibt kein","Нет молока.","Es gibt keine Milch."],["никто","nikto","niemand","Никто не знает.","Niemand weiß es."],["ничего","nitschevo","nichts","Я ничего не знаю.","Ich weiß nichts."],["никогда","nikagda","nie/niemals","Я никогда не был.","Ich war nie dort."],["нигде","nigdje","nirgends","Нигде нет.","Es ist nirgends."],["никуда","nikuda","nirgendwohin","Я никуда не иду.","Ich gehe nirgendwohin."],["ни...ни","ni...ni","weder...noch","Ни да, ни нет.","Weder ja noch nein."]]},
+{label:"⭐ Doppelte Verneinung ist im Russischen PFLICHT",headers:["Deutsch (einfach)","Russisch (doppelt) ✅","Übersetzung"],rows:[["Niemand weiß es.","Никто не знает.","Niemand weiß es."],["Ich esse das nie.","Я никогда не ем это.","Ich esse das nie."],["Ich habe nichts gesehen.","Я ничего не видел.","Ich habe nichts gesehen."],["Niemand weiß etwas.","Никто ничего не знает.","Dreifach — vollkommen korrekt!"]]}
+]}
+];
+/* ENGINE */
+const ALL={ruen:DR,rude:DD,enru:DE,deru:DG};
+const THM={ruen:'t-ruen',rude:'t-rude',enru:'t-enru',deru:'t-deru'};
+const CYR={enru:CE,deru:CD};
+let lang='ruen',sec=DR[0].id;
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+function alphaGrid(data){
+  return '<div class="ag">'+data.map(([l,s,m,x])=>
+    `<div class="ac"><span class="al">${esc(l)}</span><span class="as">${esc(s)}</span><span class="am">${esc(m)}</span><span class="am" style="opacity:.6">${esc(x)}</span></div>`
+  ).join('')+'</div>';
+}
+
+function renderTable(t){
+  const ths=t.headers.map(h=>`<th>${esc(h)}</th>`).join('');
+  const trs=t.rows.map(r=>{
+    const w=r.some(c=>/^[⚠️⭐✅❌]/.test(String(c)));
+    return `<tr class="${w?'wr':''}">${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`;
+  }).join('');
+  return `<div class="card"><div class="cl"><span class="cd">◆</span><span class="ct">${esc(t.label)}</span></div><div class="cw"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div></div>`;
+}
+
+function renderSec(s){
+  const isAlpha=s.id==='alp';
+  let ag='';
+  if(isAlpha&&CYR[lang]){
+    ag=`<div class="card" style="margin-bottom:2rem"><div class="cl"><span class="cd">◆</span><span class="ct">All 33 Cyrillic letters / Alle 33 kyrillischen Buchstaben</span></div>${alphaGrid(CYR[lang])}</div>`;
+  }
+  return `<div class="sh"><h2>${esc(s.title)}</h2><p>${esc(s.sub)}</p></div>${ag}${s.tables.map(renderTable).join('')}`;
+}
+
+function renderNav(data){
+  return data.map(s=>`<button class="sb${s.id===sec?' on':''}" onclick="swS('${s.id}')">${esc(s.nav)}</button>`).join('');
+}
+
+function refresh(s){
+  const el=document.getElementById('content');
+  el.style.animation='none';
+  el.innerHTML=renderSec(s);
+  void el.offsetWidth;
+  el.style.animation='';
+}
+
+function swL(l){
+  lang=l;
+  const data=ALL[l];
+  sec=data[0].id;
+  document.body.className=THM[l];
+  document.querySelectorAll('.lb').forEach(b=>b.classList.toggle('on',b.getAttribute('onclick').includes(`'${l}'`)));
+  document.getElementById('sn').innerHTML=renderNav(data);
+  refresh(data[0]);
+}
+
+function swS(id){
+  sec=id;
+  const data=ALL[lang];
+  const s=data.find(x=>x.id===id);
+  document.querySelectorAll('.sb').forEach(b=>b.classList.toggle('on',b.getAttribute('onclick').includes(`'${id}'`)));
+  refresh(s);
+  document.getElementById('content').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+document.getElementById('sn').innerHTML=renderNav(DR);
+refresh(DR[0]);
+</script>
+</body>
+</html>
